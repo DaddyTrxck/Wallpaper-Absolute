@@ -1,5 +1,3 @@
-![Virus Total Result](github-banner.png)
-
 # Wallpaper Absolute
 
 **Your desktop. Your atmosphere.**
@@ -34,3 +32,5 @@ Wallpaper Absolute is actively developed. More improvements and features are com
 Full source code and build instructions are available in this repository.
 
 **Thanks for supporting Wallpaper Absolute!**
+
+![Virus Total Result](github-banner.png)
