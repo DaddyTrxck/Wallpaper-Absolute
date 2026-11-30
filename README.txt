@@ -23,11 +23,6 @@ After a successful build, the folder contains exactly:
        Source\
        Wallpaper Absolute.exe
 
-The builder does not create a customer ZIP, Legal folder, logs folder, Output folder,
-or any other persistent packaging directory. Temporary build files under Source\bin
-and Source\obj are automatically removed after the build attempt, whether it succeeds
-or fails. The supplied Source folder therefore stays source-only.
-
 BUILD REQUIREMENTS
 ------------------
 - Windows 10 or Windows 11. The WPF application must be compiled on Windows.
@@ -63,10 +58,13 @@ It is placed in this same folder, beside build.py and README.txt. The builder ve
 the executable's Windows PE signature, minimum file size and SHA-256 after copying it.
 The success message is displayed only after those checks pass.
 
-The builder does not create a Wallpaper-Absolute-Beta-1.zip or any other ZIP file.
-It does not generate persistent build logs. If a build fails, the error and relevant
-compiler output are displayed in the terminal; run the command again after correcting
-the reported issue.
+OFFICIAL WALLPAPER ASSET NAMES
+------------------------------
+Official image files use stable numbered resource names (Wallpaper-001 through
+Wallpaper-130, retaining each file's image extension). The customer-facing title and
+category are stored separately in the wallpaper catalogue and integrity manifest.
+Do not rename, reorder or replace an official image without updating the catalogue and
+compiled manifest together. The builder checks the numbered sequence and every SHA-256.
 
 SOURCE CONTENTS
 ---------------

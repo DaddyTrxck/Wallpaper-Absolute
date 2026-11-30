@@ -144,8 +144,12 @@ def verify_catalog():
     allowed_categories = {"Nature", "People", "Coding", "Gaming", "Places", "Animals"}
     seen = set()
     errors = []
-    for item in items:
+    for index, item in enumerate(items, start=1):
         resource = item.get("resource", "")
+        extension = Path(resource).suffix.lower()
+        expected_resource = "Wallpaper-{:03d}{}".format(index, extension)
+        if resource != expected_resource:
+            errors.append("Wallpaper resource names must follow the catalogue sequence. Expected {} but found {}.".format(expected_resource, resource))
         path = ASSET_DIR / resource
         if not path.is_file():
             errors.append("Missing asset: " + resource)
