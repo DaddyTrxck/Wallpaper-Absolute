@@ -1,118 +1,63 @@
-<div align="center">
-  <img src="github-banner.png" alt="Wallpaper Absolute — Your desktop. Your atmosphere. 130 curated wallpapers across six categories, multi-monitor support, day/night themes and dynamic accent colours" width="100%" />
+<p align="center">
+  <img src="github-banner.png" alt="Wallpaper Absolute — Your desktop. Your atmosphere." width="100%" />
+</p>
 
-  # Wallpaper Absolute
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Beta-805AD5?style=for-the-badge" alt="Status: Beta" />
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-2563EB?style=for-the-badge" alt="Platform: Windows 10 and 11" />
+  <img src="https://img.shields.io/badge/Wallpapers-130-4F46E5?style=for-the-badge" alt="130 curated wallpapers" />
+  <img src="https://img.shields.io/badge/Categories-6-0EA5E9?style=for-the-badge" alt="6 categories" />
+  <img src="https://img.shields.io/badge/License-All%20rights%20reserved-6B7280?style=for-the-badge" alt="All rights reserved" />
+</p>
 
-  **Your desktop. Your atmosphere.**
+<h1 align="center">Wallpaper Absolute</h1>
 
-  A local-first wallpaper manager for Windows 10 and Windows 11, with a curated official collection and a separate personal library.
+<p align="center"><strong>Your desktop. Your atmosphere.</strong></p>
 
-  [Download Beta 1](https://github.com/DaddyTrxck/Wallpaper-Absolute/releases) · [Report a bug](https://github.com/DaddyTrxck/Wallpaper-Absolute/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/DaddyTrxck/Wallpaper-Absolute/issues/new?template=feature_request.yml)
+Wallpaper Absolute is a Windows desktop wallpaper manager built to make personalising your setup feel simple, polished and enjoyable. Browse a curated collection, organise your own wallpapers, and shape the look of your desktop from one place.
 
-  ![Status: Beta](https://img.shields.io/badge/status-beta-805ad5)
-  ![Platform: Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-2563eb)
-  ![Wallpapers: 130](https://img.shields.io/badge/official%20wallpapers-130-4f46e5)
-  ![Categories: 6](https://img.shields.io/badge/categories-6-0ea5e9)
-  ![License: All rights reserved](https://img.shields.io/badge/source%20license-all%20rights%20reserved-lightgrey)
-</div>
+## Features
 
-> **Beta software:** Wallpaper Absolute Beta 1 is an early public release. Features and behaviour may change, and you may encounter defects. Back up important personal files before testing new builds.
+- **130 curated official wallpapers** across six categories: Nature, People, Coding, Gaming, Places and Animals.
+- **Personal wallpaper library** for importing and managing your own images locally.
+- **Multi-monitor support** for applying wallpapers across your desktop displays.
+- **Day and night appearance** with theme options that complement your desktop.
+- **Dynamic accent colours** that draw colour from the wallpaper you are viewing.
+- **Wallpaper preview and adjustments** to help you choose and fine-tune your desktop background.
+- **Optional daily rotation** for automatically refreshing your desktop with wallpapers from the official collection.
+- **Local-first design** — your personal wallpaper library and app preferences are stored on your PC. No Wallpaper Absolute account is required.
 
-## What it is
+## Download
 
-Wallpaper Absolute helps you organise and apply desktop wallpapers without requiring an account or a cloud library. It combines a read-only official collection with a personal library that stays on your PC.
+<p align="center">
+  <a href="https://github.com/DaddyTrxck/Wallpaper-Absolute/releases/latest">
+    <img src="https://img.shields.io/badge/Download-Latest%20Release-6D4AFF?style=for-the-badge&logo=windows&logoColor=white" alt="Download the latest release" />
+  </a>
+</p>
 
-The official Beta 1 collection contains **130 curated wallpapers** organised into six categories: **Nature, People, Coding, Gaming, Places and Animals**.
+Visit **[Releases](https://github.com/DaddyTrxck/Wallpaper-Absolute/releases)** and download the latest Wallpaper Absolute ZIP. Extract the archive, then launch **Wallpaper Absolute.exe**.
 
-## Highlights
+## Requirements
 
-- **Official collection:** browse 130 curated, bundled wallpapers. Official items are read-only in the app.
-- **Personal library:** import and manage your own wallpaper files separately from the official collection.
-- **Six clear categories:** Nature, People, Coding, Gaming, Places and Animals.
-- **Multi-monitor support:** choose where to apply a wallpaper, with display-aware sizing and scaling.
-- **Large preview:** inspect a wallpaper before applying it; use the available preview and image-adjustment controls.
-- **Search and favourites:** find wallpapers and keep a shortlist of favourites.
-- **Day/night appearance:** switch the app's appearance with the time of day.
-- **Dynamic accent colours:** derive interface accents from wallpaper colours.
-- **Optional daily rotation:** schedule changes using the official collection, with repeat avoidance until the collection has been cycled.
-- **Local management tools:** access library/cache management, backups and diagnostics from the application.
+- Windows 10 or Windows 11.
+- .NET Framework 4.8 or a compatible later 4.x release.
 
-The application supports still wallpapers. Animated wallpaper playback is not part of Beta 1.
+## Beta status
 
-## Download and build
+Wallpaper Absolute is currently in beta. Features and behaviour may change as the application continues to develop. Please report reproducible problems through the repository's GitHub Issues page. Do not post passwords, private files or other sensitive information in public reports.
 
-The public Beta 1 release provides the **builder package**. It contains the build launcher, instructions and application source; it is not a precompiled installer.
+## Privacy and security
 
-1. Open the [latest release](https://github.com/DaddyTrxck/Wallpaper-Absolute/releases) and download the Beta 1 builder ZIP.
-2. Extract the complete ZIP to a normal writable folder on a Windows 10 or Windows 11 PC.
-3. Install Python 3.8 or newer and the .NET 8 SDK or newer. The .NET SDK must include the Windows desktop/WPF build targets.
-4. Open the extracted folder in Windows Terminal or Command Prompt.
-5. Run the source/catalogue validation first:
+Wallpaper Absolute is designed to manage wallpaper files and preferences locally on your Windows device. Your personal wallpaper library is not intended to be uploaded to a Wallpaper Absolute service. The application does not require an account.
 
-   ```powershell
-   python build.py --self-test
-   ```
+Download releases only from this official repository. For security concerns, use GitHub's private vulnerability-reporting options when available rather than publishing details of an unpatched issue.
 
-6. When validation passes, build the application:
+## License
 
-   ```powershell
-   python build.py
-   ```
+Wallpaper Absolute is proprietary software. All rights are reserved by the publisher. No licence is granted to copy, modify, redistribute or create derivative works from the application or its included materials unless explicit written permission has been provided.
 
-7. When the build completes successfully, launch **`Wallpaper Absolute.exe`** from the builder folder.
-
-The builder uses Python's standard library; no `pip` packages are required. The first build may need internet access to restore the .NET Framework 4.8 reference assemblies from NuGet. The application targets .NET Framework 4.8 and Windows 10/11.
-
-For full prerequisites and troubleshooting, see [`docs/INSTALLATION.md`](docs/INSTALLATION.md) and the builder's included `README.txt`.
-
-## Privacy and network use
-
-Wallpaper Absolute is designed to keep its wallpaper library, settings, cache, backups and diagnostics on the local PC. The app does not require a Wallpaper Absolute account or a project-operated cloud service.
-
-The **build process** is separate: it may contact NuGet to restore build-time reference assemblies. Optional Windows Defender scanning uses the security configuration supplied by Windows. Windows' own Defender cloud-protection settings are controlled by the operating system and are not a Wallpaper Absolute account or upload feature.
-
-Read [`docs/PRIVACY.md`](docs/PRIVACY.md) for the practical data-handling summary. Do not attach diagnostic logs publicly until you have checked them for personal paths or other information you do not want to share.
-
-## Preview
-
-The banner above is project branding and a feature overview, not a screenshot of the running application. Current Beta 1 application screenshots will be added here after they are captured from the final public build. Older development screenshots are deliberately not used because they show an earlier 35-wallpaper catalogue and outdated categories.
-
-See [`docs/screenshots/README.md`](docs/screenshots/README.md) for the exact screenshot set to add.
-
-## Releases and versioning
-
-- **Beta 1** is the first public beta line.
-- Future beta releases will include their own release notes, asset list and SHA-256 checksum where provided.
-- Development versions use the project's versioning convention: increment the major number for feature additions/removals; use a patch suffix for fixes only.
-
-See [`CHANGELOG.md`](CHANGELOG.md) for the public release history and [`docs/KNOWN-ISSUES.md`](docs/KNOWN-ISSUES.md) for current Beta 1 limitations. Always use the official Releases page for downloads rather than third-party mirrors.
-
-## Credits and permissions
-
-The official collection contains 130 curated image assets. The publisher has confirmed distribution rights for all 130 wallpapers. The public repository does not claim that the publisher created every underlying image; source/permission records are maintained separately from this public source tree.
-
-Project branding artwork is created specifically for Wallpaper Absolute. Build-time .NET Framework reference assemblies are restored from NuGet and are not bundled as application wallpaper content.
-
-See [`CREDITS.md`](CREDITS.md). If an upstream asset licence requires a specific public attribution, that attribution must be included in the relevant release materials; a general collection credit does not override an individual licence condition.
-
-## Source code and licence
-
-The source is published for inspection and development transparency. **No open-source licence is currently granted.** Unless the repository owner publishes a separate licence or gives written permission, do not copy, modify, redistribute or repackage the source code or artwork.
-
-Any use of a compiled release is subject to the terms supplied with that release. See [`LICENSE.md`](LICENSE.md) for the current source-repository notice. This notice is not a substitute for any third-party licence that applies to an included dependency or asset.
-
-## Support and feedback
-
-- [Report a reproducible bug](https://github.com/DaddyTrxck/Wallpaper-Absolute/issues/new?template=bug_report.yml)
-- [Suggest an improvement](https://github.com/DaddyTrxck/Wallpaper-Absolute/issues/new?template=feature_request.yml)
-- For security-sensitive reports, follow [`SECURITY.md`](SECURITY.md) rather than opening a public issue.
-
-When reporting a problem, include the app version, Windows version, exact steps, expected result and actual result. Redact your Windows username, personal folder names and any other private data from logs before sharing them.
+The inclusion of a release download does not transfer ownership of the application or wallpaper collection.
 
 ---
 
-<div align="center">
-  **Wallpaper Absolute** · Beta 1 · Windows 10 / Windows 11
-
-  *Your desktop. Your atmosphere.*
-</div>
+<p align="center"><sub>Wallpaper Absolute · Windows 10 / 11 · Beta</sub></p>
