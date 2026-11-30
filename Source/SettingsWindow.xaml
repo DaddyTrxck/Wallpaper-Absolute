@@ -1,0 +1,159 @@
+<Window x:Class="WallpaperStudio.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Wallpaper Absolute Settings" Width="780" Height="790"
+        MinWidth="700" MinHeight="700" WindowStartupLocation="CenterOwner"
+        ResizeMode="CanResizeWithGrip" Background="{DynamicResource CanvasBrush}"
+        FontFamily="Segoe UI" ShowInTaskbar="False">
+    <Window.Resources>
+        <Style TargetType="TabItem">
+            <Setter Property="Foreground" Value="{DynamicResource BodyTextBrush}" />
+            <Setter Property="Padding" Value="16,10" />
+            <Setter Property="Margin" Value="0,0,8,0" />
+            <Setter Property="FontSize" Value="12" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="TabItem">
+                        <Border x:Name="TabSurface" Background="{DynamicResource PanelRaisedBrush}" BorderBrush="{DynamicResource BorderBrushSoft}"
+                                BorderThickness="1" CornerRadius="10" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="TabSurface" Property="Background" Value="{DynamicResource AccentBrush}" />
+                                <Setter TargetName="TabSurface" Property="BorderBrush" Value="{DynamicResource AccentBrush}" />
+                                <Setter Property="Foreground" Value="#07101F" />
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="TabSurface" Property="Opacity" Value="0.9" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+    <Grid Margin="26">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0" Margin="0,0,0,19">
+            <TextBlock Text="PERSONALISE YOUR SPACE" Foreground="{DynamicResource AccentBrush}" FontSize="10" FontWeight="Bold" />
+            <TextBlock Text="Settings" Foreground="{DynamicResource TextBrush}" FontSize="27" FontWeight="SemiBold" Margin="0,5,0,0" />
+            <TextBlock Text="Everything here is stored locally on this computer." Foreground="{DynamicResource MutedBrush}" FontSize="12" Margin="0,5,0,0" />
+        </StackPanel>
+
+        <TabControl x:Name="SettingsTabs" Grid.Row="1" BorderThickness="0" Background="Transparent" Padding="0">
+            <TabItem Header="General">
+                <ScrollViewer VerticalScrollBarVisibility="Hidden" Padding="0,14,5,5">
+                    <StackPanel>
+                        <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource CardBorderBrush}" BorderThickness="1" CornerRadius="14" Padding="18" Margin="0,0,0,13">
+                            <StackPanel>
+                                <TextBlock Text="Appearance" Foreground="{DynamicResource TextBrush}" FontSize="15" FontWeight="SemiBold" />
+                                <TextBlock Text="Choose the overall app theme, ambient atmosphere and accent behaviour." Foreground="{DynamicResource MutedBrush}" FontSize="11" Margin="0,4,0,12" />
+                                <Grid Margin="0,0,0,10">
+                                    <Grid.ColumnDefinitions><ColumnDefinition Width="150"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                                    <TextBlock Text="App theme" Foreground="{DynamicResource BodyTextBrush}" VerticalAlignment="Center" />
+                                    <ComboBox x:Name="ThemeCombo" Grid.Column="1" Height="38" Style="{StaticResource ModernComboBox}" />
+                                </Grid>
+                                <CheckBox x:Name="DynamicAccentToggle" Content="Dynamic accent colours" Style="{StaticResource RotationCheckBox}" />
+                                <TextBlock Text="When you preview a wallpaper, a restrained accent colour is sampled from its image." Foreground="{DynamicResource MutedBrush}" FontSize="10" TextWrapping="Wrap" Margin="27,5,0,10" />
+                                <CheckBox x:Name="AmbientInterfaceToggle" Content="Ambient interface" Style="{StaticResource RotationCheckBox}" />
+                                <TextBlock Text="Adds a subtle, low-contrast colour atmosphere to the app background using the selected wallpaper. This does not change the wallpaper or send image data anywhere." Foreground="{DynamicResource MutedBrush}" FontSize="10" TextWrapping="Wrap" Margin="27,5,0,0" />
+                            </StackPanel>
+                        </Border>
+
+                        <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource CardBorderBrush}" BorderThickness="1" CornerRadius="14" Padding="18" Margin="0,0,0,13">
+                            <StackPanel>
+                                <TextBlock Text="Wallpaper space" Foreground="{DynamicResource TextBrush}" FontSize="15" FontWeight="SemiBold" />
+                                <TextBlock Text="Adjust the density of your wallpaper gallery." Foreground="{DynamicResource MutedBrush}" FontSize="11" Margin="0,4,0,12" />
+                                <Grid>
+                                    <Grid.ColumnDefinitions><ColumnDefinition Width="150"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                                    <TextBlock Text="Gallery layout" Foreground="{DynamicResource BodyTextBrush}" VerticalAlignment="Center" />
+                                    <ComboBox x:Name="GalleryLayoutCombo" Grid.Column="1" Height="38" Style="{StaticResource ModernComboBox}" />
+                                </Grid>
+                            </StackPanel>
+                        </Border>
+
+                        <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource CardBorderBrush}" BorderThickness="1" CornerRadius="14" Padding="18" Margin="0,0,0,13">
+                            <StackPanel>
+                                <TextBlock Text="Import protection" Foreground="{DynamicResource TextBrush}" FontSize="15" FontWeight="SemiBold" />
+                                <TextBlock Text="Optional local image scanning before an imported file is added to My Wallpapers." Foreground="{DynamicResource MutedBrush}" FontSize="11" TextWrapping="Wrap" Margin="0,4,0,12" />
+                                <CheckBox x:Name="DefenderToggle" Content="Scan imported images with Microsoft Defender" Style="{StaticResource RotationCheckBox}" />
+                                <TextBlock Text="Windows Security controls its scanning and cloud-protection behaviour. Wallpaper Studio does not upload your library." Foreground="{DynamicResource MutedBrush}" FontSize="10" TextWrapping="Wrap" Margin="27,5,0,0" />
+                            </StackPanel>
+                        </Border>
+
+                        <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource CardBorderBrush}" BorderThickness="1" CornerRadius="14" Padding="18" Margin="0,0,0,13">
+                            <StackPanel>
+                                <TextBlock Text="Performance" Foreground="{DynamicResource TextBrush}" FontSize="15" FontWeight="SemiBold" />
+                                <TextBlock Text="Wallpaper Studio adapts thumbnail memory usage to available system memory." Foreground="{DynamicResource MutedBrush}" FontSize="11" TextWrapping="Wrap" Margin="0,4,0,12" />
+                                <CheckBox x:Name="ResourceMonitoringToggle" Content="Enable local resource monitoring" Style="{StaticResource RotationCheckBox}" />
+                                <TextBlock x:Name="ResourceStatusText" Text="Reading local resource information…" Foreground="{DynamicResource MutedBrush}" FontSize="10" TextWrapping="Wrap" Margin="27,7,0,0" />
+                            </StackPanel>
+                        </Border>
+                        <TextBlock Text="Wallpaper Studio does not require an account. Your library, collections, settings, image edits and monitoring data remain on this PC." Foreground="{DynamicResource MutedBrush}" FontSize="10" TextWrapping="Wrap" Margin="4,0,4,12" />
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+
+            <TabItem Header="Storage">
+                <ScrollViewer VerticalScrollBarVisibility="Hidden" Padding="0,14,5,5">
+                    <StackPanel>
+                        <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource CardBorderBrush}" BorderThickness="1" CornerRadius="14" Padding="19" Margin="0,0,0,13">
+                            <StackPanel>
+                                <TextBlock Text="Local storage overview" Foreground="{DynamicResource TextBrush}" FontSize="17" FontWeight="SemiBold" />
+                                <TextBlock Text="A read-only breakdown of files managed by Wallpaper Studio on this PC." Foreground="{DynamicResource MutedBrush}" FontSize="11" Margin="0,5,0,15" TextWrapping="Wrap" />
+                                <TextBlock x:Name="StorageTotalText" Text="Calculating local usage…" Foreground="{DynamicResource AccentBrush}" FontSize="26" FontWeight="Bold" />
+                                <TextBlock Text="TOTAL APPLICATION DATA" Foreground="{DynamicResource MutedBrush}" FontSize="9" FontWeight="Bold" Margin="0,2,0,15" />
+                                <Grid Margin="0,0,0,10"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><TextBlock Text="My Wallpapers" Foreground="{DynamicResource BodyTextBrush}"/><TextBlock x:Name="StorageLibraryText" Grid.Column="1" Foreground="{DynamicResource TextBrush}" FontWeight="SemiBold"/></Grid>
+                                <Grid Margin="0,0,0,10"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><TextBlock Text="Cache and generated previews" Foreground="{DynamicResource BodyTextBrush}"/><TextBlock x:Name="StorageCacheText" Grid.Column="1" Foreground="{DynamicResource TextBrush}" FontWeight="SemiBold"/></Grid>
+                                <Grid Margin="0,0,0,10"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><TextBlock Text="Backups" Foreground="{DynamicResource BodyTextBrush}"/><TextBlock x:Name="StorageBackupsText" Grid.Column="1" Foreground="{DynamicResource TextBrush}" FontWeight="SemiBold"/></Grid>
+                                <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><TextBlock Text="Logs" Foreground="{DynamicResource BodyTextBrush}"/><TextBlock x:Name="StorageLogsText" Grid.Column="1" Foreground="{DynamicResource TextBrush}" FontWeight="SemiBold"/></Grid>
+                            </StackPanel>
+                        </Border>
+                        <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource CardBorderBrush}" BorderThickness="1" CornerRadius="14" Padding="19">
+                            <StackPanel>
+                                <TextBlock Text="Storage location" Foreground="{DynamicResource TextBrush}" FontSize="14" FontWeight="SemiBold" />
+                                <TextBlock x:Name="StoragePathText" TextWrapping="Wrap" Foreground="{DynamicResource MutedBrush}" FontSize="10" Margin="0,7,0,13" />
+                                <Button Content="Refresh storage usage" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left" Click="RefreshReports_Click" />
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+
+            <TabItem Header="Logs &amp; diagnostics">
+                <Grid Margin="0,14,0,5">
+                    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+                    <Border Grid.Row="0" Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource CardBorderBrush}" BorderThickness="1" CornerRadius="14" Padding="18" Margin="0,0,0,12">
+                        <StackPanel>
+                            <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><TextBlock Text="Application health" Foreground="{DynamicResource TextBrush}" FontSize="16" FontWeight="SemiBold"/><TextBlock x:Name="DiagnosticsHealthText" Grid.Column="1" Text="Checking…" Foreground="{DynamicResource AccentBrush}" FontSize="12" FontWeight="Bold" HorizontalAlignment="Right"/></Grid>
+                            <TextBlock x:Name="DiagnosticsSummaryText" Text="Collecting local diagnostics…" Foreground="{DynamicResource MutedBrush}" FontSize="10" TextWrapping="Wrap" Margin="0,10,0,0" />
+                        </StackPanel>
+                    </Border>
+                    <Grid Grid.Row="1" Margin="0,0,0,10">
+                        <TextBlock Text="LATEST APPLICATION LOG" Foreground="{DynamicResource MutedBrush}" FontSize="9" FontWeight="Bold" VerticalAlignment="Center" />
+                        <TextBlock x:Name="LatestLogNameText" Text="None" Foreground="{DynamicResource BodyTextBrush}" FontSize="10" HorizontalAlignment="Right" VerticalAlignment="Center" />
+                    </Grid>
+                    <Border Grid.Row="2" Background="{DynamicResource InputBrush}" BorderBrush="{DynamicResource BorderBrushSoft}" BorderThickness="1" CornerRadius="12" Padding="10">
+                        <TextBox x:Name="RecentLogsText" IsReadOnly="True" AcceptsReturn="True" TextWrapping="NoWrap"
+                                 VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto"
+                                 Background="Transparent" BorderThickness="0" Foreground="{DynamicResource BodyTextBrush}"
+                                 FontFamily="Consolas" FontSize="10" />
+                    </Border>
+                </Grid>
+            </TabItem>
+        </TabControl>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button Content="Open log folder" Style="{StaticResource SecondaryButton}" Margin="0,0,10,0" Click="OpenLogsFolder_Click" />
+            <Button Content="Refresh reports" Style="{StaticResource SecondaryButton}" Margin="0,0,10,0" Click="RefreshReports_Click" />
+            <Button Content="Cancel" Style="{StaticResource SecondaryButton}" Width="90" Margin="0,0,10,0" Click="Cancel_Click" />
+            <Button Content="Save settings" Style="{StaticResource PrimaryButton}" Width="120" Click="Save_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

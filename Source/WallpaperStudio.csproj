@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>WallpaperStudio</RootNamespace>
+    <AssemblyName>WallpaperStudio</AssemblyName>
+    <AssemblyTitle>Wallpaper Absolute</AssemblyTitle>
+    <Product>Wallpaper Absolute</Product>
+    <Description>Wallpaper Absolute for Windows 10 and Windows 11</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\WallpaperStudio.ico</ApplicationIcon>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <LangVersion>7.3</LangVersion>
+    <Deterministic>true</Deterministic>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.1</FileVersion>
+    <Version>1.0.0-beta.1</Version>
+    <InformationalVersion>1.0.0-beta.1</InformationalVersion>
+    <Nullable>disable</Nullable>
+    <DebugType>portable</DebugType>
+    <Optimize>true</Optimize>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Splash.png" />
+    <Resource Include="Assets\Logo.png" />
+    <Resource Include="Assets\WallpaperStudio.ico" />
+    <EmbeddedResource Include="Assets\WallpaperCatalog.v9.json" />
+    <EmbeddedResource Include="Assets\Wallpapers\*.jpeg">
+      <LogicalName>WallpaperStudio.Assets.Wallpapers.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Assets\Wallpapers\*.jpg">
+      <LogicalName>WallpaperStudio.Assets.Wallpapers.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Assets\Wallpapers\*.png">
+      <LogicalName>WallpaperStudio.Assets.Wallpapers.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="All" />
+  </ItemGroup>
+</Project>

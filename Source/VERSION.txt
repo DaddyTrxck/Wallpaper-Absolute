@@ -1,0 +1,7 @@
+Wallpaper Absolute Beta 1
+Product version: 1.0.0-beta.1
+Assembly: 1.0.0.0
+File version: 1.0.0.1
+Development source baseline: Wallpaper-Absolute-V9.1
+Official wallpaper catalog: 130
+Categories: Nature, People, Coding, Gaming, Places, Animals
