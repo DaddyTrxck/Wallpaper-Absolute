@@ -1,5 +1,3 @@
-![Wallpaper Absolute](github-banner.png)
-
 # Wallpaper Absolute
 
 **Your desktop. Your atmosphere.**
