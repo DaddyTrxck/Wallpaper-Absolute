@@ -35,7 +35,7 @@ Wallpaper Absolute is a Windows desktop wallpaper manager built to make personal
   </a>
 </p>
 
-Visit **[Releases](https://github.com/DaddyTrxck/Wallpaper-Absolute/releases/tag/Beta-Version-1)** and download the latest Wallpaper Absolute ZIP. Extract the archive, then launch **Wallpaper Absolute.exe**.
+Visit **[Releases](https://github.com/DaddyTrxck/Wallpaper-Absolute/releases/tag/Beta-Version-1)** and download the latest Wallpaper Absolute ZIP. Extract the archive, open terminal from the folder's path, run `python build.py` then launch **Wallpaper Absolute.exe**.
 
 ## Requirements
 
