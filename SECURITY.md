@@ -22,3 +22,4 @@ This is a small project maintained on a best-effort basis. A report is not a pro
 - Verify a published SHA-256 checksum against the exact downloaded file.
 - Treat third-party malware-scanner results as time-specific signals, not a guarantee that a file is safe.
 - Do not disable Windows security protections solely to run the application.
+- Hash: 899484c931605ce0b4f0b24f77e84259a64f5d3788fc95f03847d818d121ce4f
