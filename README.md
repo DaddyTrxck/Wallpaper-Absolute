@@ -29,7 +29,7 @@ Windows 10 and Windows 11.
 
 ### Development
 
-Wallpaper Absolute is actively developed. More improvements and features are coming soon.
+Wallpaper Absolute is actively developed. More improvements and features are coming soon!
 
 Full source code and build instructions are available in this repository.
 
