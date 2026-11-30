@@ -60,4 +60,6 @@ The inclusion of a release download does not transfer ownership of the applicati
 
 ---
 
-<p align="center"><sub>Wallpaper Absolute · Windows 10 / 11 · Beta</sub></p>
+<p align="center">
+  <img src="VT-Scan.png" width="100%" />
+</p>
