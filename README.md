@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-banner.png" alt="Wallpaper Absolute — Your desktop. Your atmosphere." width="100%" />
+  <img src="WP-Absolute.png" alt="Wallpaper Absolute — Your desktop. Your atmosphere." width="100%" />
 </p>
 
 <p align="center">
