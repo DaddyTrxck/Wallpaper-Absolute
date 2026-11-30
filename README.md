@@ -20,6 +20,7 @@ A modern wallpaper manager built for Windows 10 and Windows 11.
 ### Security
 
 VirusTotal: **0/64 detections** for the Beta 1 executable at the time of testing.
+
 Current Hash: sha256:899484c931605ce0b4f0b24f77e84259a64f5d3788fc95f03847d818d121ce4f
 
 ### Platform
